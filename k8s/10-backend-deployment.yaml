@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/ridhamsood-rrc/module_6_part3-backend:latest
+          image: ghcr.io/ridhamsood-rrc/module6_part3-backend:42438559d35d34a8957771c0aacddc8cba106576
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
